@@ -1,0 +1,142 @@
+{
+  "modules": {
+    "ApplicationFramework": {
+      "chm_file": "Aveva.ApplicationFramework.chm",
+      "namespace": "Aveva.ApplicationFramework",
+      "description": "通用应用框架 - 插件管理、服务定位器、设置管理",
+      "html_root": "chm_extract/",
+      "class_count": 273,
+      "main_classes": [
+        "Addin",
+        "AddinManager",
+        "ServiceManager",
+        "SettingsManager",
+        "AddinEventArgs",
+        "AddinEventHandler",
+        "AddinsCollection"
+      ],
+      "keywords": ["插件", "addin", "服务", "service", "设置", "settings"]
+    },
+    "Presentation": {
+      "chm_file": "Aveva.ApplicationFramework.chm",
+      "namespace": "Aveva.ApplicationFramework.Presentation",
+      "description": "UI 表现层 - 工具栏、菜单、命令系统、窗口管理",
+      "html_root": "chm_extract/",
+      "main_classes": [
+        "ButtonTool",
+        "ComboBoxTool",
+        "Command",
+        "CommandManager",
+        "CommandBar",
+        "DockedWindow",
+        "MdiWindow",
+        "WindowManager"
+      ],
+      "keywords": ["UI", "界面", "按钮", "button", "菜单", "menu", "窗口", "window", "命令", "command"]
+    },
+    "Database": {
+      "chm_file": "Aveva.Pdms.Database.chm",
+      "namespace": "Aveva.Pdms.Database",
+      "description": "数据库模块 - 元素查询、属性读写、事务管理",
+      "html_root": "chm_extract_database/",
+      "class_count": 338,
+      "main_classes": [
+        "Db",
+        "DbElement",
+        "DbAttribute",
+        "DbAttributeInstance",
+        "DatabaseService"
+      ],
+      "keywords": ["数据库", "database", "查询", "query", "过滤", "filter", "事务", "transaction", "元素", "element", "属性", "attribute"]
+    },
+    "Design": {
+      "chm_file": "Aveva.Pdms.Design.chm",
+      "namespace": "Aveva.Pdms.Design",
+      "description": "设计模块 - 设备、结构等专业建模",
+      "html_root": "chm_extract_design/",
+      "class_count": 3,
+      "main_classes": [
+        "Aid"
+      ],
+      "keywords": ["设计", "design", "设备", "equipment", "结构", "structure", "辅助", "aid"]
+    },
+    "Piping": {
+      "chm_file": "Aveva.Pdms.Piping.chm",
+      "namespace": "Aveva.Pdms.Piping",
+      "description": "管道专业 - 管道、管件、加工制造",
+      "html_root": "chm_extract_piping/",
+      "class_count": 50,
+      "main_classes": [
+        "PipePieceManager",
+        "PipeSpoolManager",
+        "FabricationMachineManager",
+        "BendingMachineResult",
+        "WeldingMachineResult"
+      ],
+      "keywords": ["管道", "pipe", "piping", "管件", "fitment", "ISO", "下料", "fabrication", "弯管", "bending", "焊接", "welding"]
+    },
+    "Geometry": {
+      "chm_file": "Aveva.Pdms.Maths.Geometry.chm",
+      "namespace": "Aveva.Pdms.Maths.Geometry",
+      "description": "几何计算 - 角度、弧线、向量、位置",
+      "html_root": "chm_extract_geometry/",
+      "class_count": 190,
+      "main_classes": [
+        "D2Angle",
+        "D2Arc"
+      ],
+      "keywords": ["几何", "geometry", "角度", "angle", "弧线", "arc", "向量", "vector", "位置", "position", "计算", "calculate", "数学", "maths"]
+    },
+    "Graphics": {
+      "chm_file": "Aveva.Pdms.Graphics.chm",
+      "namespace": "Aveva.Pdms.Graphics",
+      "description": "图形模块 - 颜色、绘图列表、图形渲染",
+      "html_root": "chm_extract_graphics/",
+      "class_count": 23,
+      "main_classes": [
+        "Colour",
+        "ColourTable",
+        "DrawList"
+      ],
+      "keywords": ["图形", "graphics", "颜色", "colour", "绘图", "draw", "渲染", "render"]
+    },
+    "Shared": {
+      "chm_file": "Aveva.Pdms.Shared.chm",
+      "namespace": "Aveva.Pdms.Shared",
+      "description": "共享组件 - 剪贴板、当前元素事件",
+      "html_root": "chm_extract_shared/",
+      "class_count": 42,
+      "main_classes": [
+        "Clipboard",
+        "CurrentElementChangedEventArgs"
+      ],
+      "keywords": ["共享", "shared", "剪贴板", "clipboard", "事件", "event"]
+    },
+    "Utilities": {
+      "chm_file": "Aveva.Pdms.Utilities.chm",
+      "namespace": "Aveva.Pdms.Utilities",
+      "description": "实用工具 - 命令行、消息、表单刷新",
+      "html_root": "chm_extract_utilities/",
+      "class_count": 55,
+      "main_classes": [
+        "CommandLine",
+        "Messaging",
+        "FormRefresh"
+      ],
+      "keywords": ["工具", "utilities", "命令行", "command", "消息", "message", "刷新", "refresh"]
+    },
+    "Standalone": {
+      "chm_file": "Aveva.Pdms.Standalone.chm",
+      "namespace": "Aveva.Pdms.Standalone",
+      "description": "独立运行环境 - PDMS 离线功能",
+      "html_root": "chm_extract_standalone/",
+      "class_count": 2,
+      "main_classes": [
+        "PdmsStandalone"
+      ],
+      "keywords": ["独立", "standalone", "离线", "offline"]
+    }
+  },
+  "last_updated": "2026-04-23",
+  "total_classes_indexed": 982
+}

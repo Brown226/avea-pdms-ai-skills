@@ -1,0 +1,133 @@
+{
+  "ApplicationFramework": {
+    "class_count": 273,
+    "sample_classes": [
+      "Addin",
+      "Start",
+      "Stop",
+      "AddinEventArgs",
+      "AddinEventHandler",
+      "AddinManager",
+      "Instance",
+      "Load",
+      "LoadAddins",
+      "StartAddins"
+    ]
+  },
+  "Database": {
+    "class_count": 338,
+    "sample_classes": [
+      "Changes",
+      "Claim",
+      "DatabaseService",
+      "MDBClosed",
+      "MDBClosing",
+      "MDBOpened",
+      "OpenProject",
+      "PostGetWork",
+      "PostOpenProject",
+      "PostRedo"
+    ]
+  },
+  "Unknown": {
+    "class_count": 6,
+    "sample_classes": [
+      "Database",
+      "Design",
+      "Geometry",
+      "Graphics",
+      "Shared",
+      "Standalone"
+    ]
+  },
+  "Design": {
+    "class_count": 3,
+    "sample_classes": [
+      "ClearPipeProductionTags",
+      "Aid",
+      "UnenhanceAll"
+    ]
+  },
+  "Piping": {
+    "class_count": 50,
+    "sample_classes": [
+      "AllBendsSameRadius",
+      "BendingDirectionForward",
+      "BendingMachine",
+      "BendsNotMitred",
+      "CutLength",
+      "EndsExcessPassed",
+      "FailureResolvable",
+      "FeedExcessModificationsRequired",
+      "FeedExcessPassed",
+      "FinishedLength"
+    ]
+  },
+  "Geometry": {
+    "class_count": 190,
+    "sample_classes": [
+      "angleUnits",
+      "Cosec",
+      "Cotan",
+      "D2Angle",
+      "Multiply",
+      "Normalize",
+      "NormDegrees",
+      "NormRadians",
+      "op_Addition",
+      "op_Multiply"
+    ]
+  },
+  "Graphics": {
+    "class_count": 23,
+    "sample_classes": [
+      "Blue",
+      "Green",
+      "Colour",
+      "Index",
+      "Red",
+      "ColourTable",
+      "Colours",
+      "Exists",
+      "DrawList",
+      "DrawListChange"
+    ]
+  },
+  "Shared": {
+    "class_count": 42,
+    "sample_classes": [
+      "CurrentClipboard",
+      "Clipboard",
+      "Mode",
+      "ClipboardFields",
+      "CurrentElementChanged",
+      "CurrentElement",
+      "RaiseCurrentElementChanged",
+      "CurrentElementChangedEventArgs",
+      "CurrentElementChangedEventHandler",
+      "changes"
+    ]
+  },
+  "Utilities": {
+    "class_count": 55,
+    "sample_classes": [
+      "CommandString",
+      "Error",
+      "FormRefresh",
+      "Queue",
+      "Result",
+      "Run",
+      "RunInPdms",
+      "Update",
+      "CommandLine",
+      "Messaging"
+    ]
+  },
+  "Standalone": {
+    "class_count": 2,
+    "sample_classes": [
+      "Finish",
+      "PdmsStandalone"
+    ]
+  }
+}
