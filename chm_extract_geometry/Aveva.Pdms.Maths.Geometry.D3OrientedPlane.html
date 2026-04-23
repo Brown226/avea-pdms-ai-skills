@@ -1,0 +1,54 @@
+<html dir="LTR">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=Windows-1252" />
+    <meta name="vs_targetSchema" content="http://schemas.microsoft.com/intellisense/ie5" />
+    <title>D3OrientedPlane Class</title>
+    <xml>
+    </xml>
+    <link rel="stylesheet" type="text/css" href="MSDN.css" />
+  </head>
+  <body id="bodyID" class="dtBODY">
+    <div id="nsbanner">
+      <div id="bannerrow1">
+        <table class="bannerparthead" cellspacing="0">
+          <tr id="hdr">
+            <td class="runninghead">AVEVA Maths / Geometry .NET Public Interface</td>
+            <td class="product">
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div id="TitleRow">
+        <h1 class="dtH1">D3OrientedPlane Class</h1>
+      </div>
+    </div>
+    <div id="nstext">
+      <p> Class definition for an oriented plane This class is intended for use as a local coordinate system so that plane coordinate geometry can be performed. Conceptually it has a one-to-one correspondence with PDMS's orientated plane. Apart from its direct use for the 2-d geometry constructor, it is intended that arcs, planar curves and lines in 3-d are reduced to 2-d via mth2&lt;obj&gt;(const mth3&lt;obj&gt;, const D3OrientedPlane); To create the plane you need to supply an origin (D3Point) and two axes u,v - both D3Vector. The plane normal is then defined by u x v. This class always creates a plane with right-handed orthonormal axes. An internal flag is set if the data is invalid (e.g. the input vectors are null or colinear) and an attempt to use an invalid class will result in an assertion failure. Applications should use the 'inValid()' method to preemptively trap this condition. A cast to a D3Plane exists so that geometric operations on a D3Plane will also work on an D3OrientedPlane; you can also cast to a D3Transform. </p>
+      <p>For a list of all members of this type, see <a href="Aveva.Pdms.Maths.Geometry.D3OrientedPlaneMembers.html">D3OrientedPlane Members</a>.</p>
+      <p>
+        <a href="ms-help://MS.NETFrameworkSDKv1.1/cpref/html/frlrfSystemObjectClassTopic.htm">System.Object</a>
+        <br />   <b>Aveva.Pdms.Maths.Geometry.D3OrientedPlane</b></p>
+      <div class="syntax">
+        <div>public abstract class D3OrientedPlane</div>
+      </div>
+      <H4 class="dtH4">Thread Safety</H4>
+      <P>Public static (<b>Shared</b> in Visual Basic) members of this type are 
+				safe for multithreaded operations. Instance members are <b>not</b> guaranteed to be 
+				thread-safe.</P>
+      <h4 class="dtH4">Requirements</h4>
+      <p>
+        <b>Namespace: </b>
+        <a href="Aveva.Pdms.Maths.Geometry.html">Aveva.Pdms.Maths.Geometry</a>
+      </p>
+      <p>
+        <b>Assembly: </b>Aveva.Pdms.Maths.Geometry (in Aveva.Pdms.Maths.Geometry.dll)
+					</p>
+      <h4 class="dtH4">See Also</h4>
+      <p>
+        <a href="Aveva.Pdms.Maths.Geometry.D3OrientedPlaneMembers.html">D3OrientedPlane Members</a> | <a href="Aveva.Pdms.Maths.Geometry.html">Aveva.Pdms.Maths.Geometry Namespace</a></p>
+      
+      <hr />
+      <div id="footer">&copy;AVEVA Solutions Ltd 2007</div>
+    </div>
+  </body>
+</html>

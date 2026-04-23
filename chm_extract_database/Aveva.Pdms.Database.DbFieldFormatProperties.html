@@ -1,0 +1,49 @@
+<html dir="LTR">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=Windows-1252" />
+    <meta name="vs_targetSchema" content="http://schemas.microsoft.com/intellisense/ie5" />
+    <title>DbFieldFormat Properties</title>
+    <xml>
+    </xml>
+    <link rel="stylesheet" type="text/css" href="MSDN.css" />
+  </head>
+  <body id="bodyID" class="dtBODY">
+    <div id="nsbanner">
+      <div id="bannerrow1">
+        <table class="bannerparthead" cellspacing="0">
+          <tr id="hdr">
+            <td class="runninghead">AVEVA Database .NET Public Interface</td>
+            <td class="product">
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div id="TitleRow">
+        <h1 class="dtH1">DbFieldFormat Properties</h1>
+      </div>
+    </div>
+    <div id="nstext">
+      <p>The properties of the <b>DbFieldFormat</b> class are listed below. For a complete list of <b>DbFieldFormat</b> class members, see the <a href="Aveva.Pdms.Database.DbFieldFormatMembers.html">DbFieldFormat Members</a> topic.</p>
+      <h4 class="dtH4">Public Instance Properties</h4>
+      <div class="tablediv">
+        <table class="dtTABLE" cellspacing="0">
+<tr VALIGN="top"><td width="50%"><img src="pubproperty.gif"></img><a href="Aveva.Pdms.Database.DbFieldFormat.ArraySeparator.html">ArraySeparator</a></td><td width="50%"> String to use to separate individual array elements. Typically ', ' for a list </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubproperty.gif"></img><a href="Aveva.Pdms.Database.DbFieldFormat.DbRestriction.html">DbRestriction</a></td><td width="50%"> INTEGER database number to restrict elements to those from a certain database for certain special fields (e.g. owner and member types). 0 for no restriction. </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubproperty.gif"></img><a href="Aveva.Pdms.Database.DbFieldFormat.DefaultAction.html">DefaultAction</a></td><td width="50%"> Action to take if a value is found which does not match a specified mapping By default, this is GET_AS_STRING which will leave the value unchanged It may be set to FIXED_STRING so that any such (unmapped) string will be replaced by the DefaultString </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubproperty.gif"></img><a href="Aveva.Pdms.Database.DbFieldFormat.DefaultString.html">DefaultString</a></td><td width="50%"> String with which to replace any string for which no individual mapping has been defined (with AddMapping) Only used if the DefaultAction is FIXED_STRING </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubproperty.gif"></img><a href="Aveva.Pdms.Database.DbFieldFormat.ItemSeparator.html">ItemSeparator</a></td><td width="50%"> String to use to separate items within compound fields. Only used for special fields such as attributes and descriptions. Typically a tab or a colon </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubproperty.gif"></img><a href="Aveva.Pdms.Database.DbFieldFormat.NonEmptyPrefix.html">NonEmptyPrefix</a></td><td width="50%"> String to prepend to the result if and only if it is not the empty string </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubproperty.gif"></img><a href="Aveva.Pdms.Database.DbFieldFormat.NonEmptySuffix.html">NonEmptySuffix</a></td><td width="50%"> String to append to the result if and only if it is not the empty string </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubproperty.gif"></img><a href="Aveva.Pdms.Database.DbFieldFormat.RemoveDuplicates.html">RemoveDuplicates</a></td><td width="50%"> Whether or not duplicate array items are to be removed NB: Equality is checked AFTER any replacements and mappings </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubproperty.gif"></img><a href="Aveva.Pdms.Database.DbFieldFormat.SortValues.html">SortValues</a></td><td width="50%"> Whether or not array items are to be sorted into alphabetic order NB: Sorting is applied AFTER any replacements and mappings </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubproperty.gif"></img><a href="Aveva.Pdms.Database.DbFieldFormat.UndefinedString.html">UndefinedString</a></td><td width="50%"> String to substitute if no value is defined </td></tr></table>
+      </div>
+      <h4 class="dtH4">See Also</h4>
+      <p>
+        <a href="Aveva.Pdms.Database.DbFieldFormat.html">DbFieldFormat Class</a> | <a href="Aveva.Pdms.Database.html">Aveva.Pdms.Database Namespace</a></p>
+      
+      <hr />
+      <div id="footer">&copy;AVEVA Solutions Ltd 2007</div>
+    </div>
+  </body>
+</html>

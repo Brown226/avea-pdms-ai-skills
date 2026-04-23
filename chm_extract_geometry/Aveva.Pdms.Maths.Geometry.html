@@ -1,0 +1,246 @@
+<html dir="LTR">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=Windows-1252" />
+    <meta name="vs_targetSchema" content="http://schemas.microsoft.com/intellisense/ie5" />
+    <title>Aveva.Pdms.Maths.Geometry</title>
+    <xml>
+    </xml>
+    <link rel="stylesheet" type="text/css" href="MSDN.css" />
+  </head>
+  <body id="bodyID" class="dtBODY">
+    <div id="nsbanner">
+      <div id="bannerrow1">
+        <table class="bannerparthead" cellspacing="0">
+          <tr id="hdr">
+            <td class="runninghead">AVEVA Maths / Geometry .NET Public Interface</td>
+            <td class="product">
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div id="TitleRow">
+        <h1 class="dtH1">Aveva.Pdms.Maths.Geometry Namespace</h1>
+      </div>
+    </div>
+    <div id="nstext">
+      <p>
+        <a href="Aveva.Pdms.Maths.GeometryHierarchy.html">Namespace hierarchy</a>
+      </p>
+      <h3 class="dtH3">Classes</h3>
+      <div class="tablediv">
+        <table class="dtTABLE" cellspacing="0">
+          <tr valign="top">
+            <th width="50%">Class</th>
+            <th width="50%">Description</th>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2Angle.html">D2Angle</a>
+            </td>
+            <td width="50%"> Class definition for an angle An object of this class represents an angle. The angle can be specified either in radians or degrees, and it can be queried in either units (irrespective of the units that were used to specify it). The functions sin() cos() belonging to this class have the property that when the angle is close to some integer multiple of PI/2 radians (90 degrees), the result is EXACTLY 0.0 , 1.0 or -1.0 as appropriate. The tolerance used for the test can be specified, but otherwise defaults to 1.0e-6 radians. Some operators are also defined. </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2Arc.html">D2Arc</a>
+            </td>
+            <td width="50%"> A directed arc class An arc can run either anticlockwise or clockwise from the start to the end angle. The direction is defined by the user. Input angles will be normalized to lie between 0 and 2pi If start and end angles are EXACTLY EQUAL then the arc will be treated as a FULL CIRCLE. All Angles are measured anticlockwise from the x axis. </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2Circle.html">D2Circle</a>
+            </td>
+            <td width="50%"> A 2-D Circle N.B. all ANGLES measured ANTI-CLOCKWISE from X-AXIS </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2DivideLine.html">D2DivideLine</a>
+            </td>
+            <td width="50%"> A 2-D Line Class, With normal n and dist d, point x is: on the line if: n.x + d = 0 above the line if: n.x + d &gt; 0 Alternative format is (a,b;c) - point (x,y) is above the line if: ax + by + c &gt; 0 The normal (as stored internally) always has magnitude 1. </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2FiniteLine.html">D2FiniteLine</a>
+            </td>
+            <td width="50%"> Finite line </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2IrregularCartesianGrid.html">D2IrregularCartesianGrid</a>
+            </td>
+            <td width="50%"> Class definition of a an Irregular Cartesian Grid. The members of this class are: 1) a mthOrientedPlane representing the origin and orientation of the grid, 2) a validity flag, 3) an array containing the x spacings for the grid definition, and 4) an array containing the y spacings for the grid definition. The x and y spacings must be non-zero and positive for this type of grid to be valid. Empty vectors will result in an invalid grid. </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2IrregularPolarGrid.html">D2IrregularPolarGrid</a>
+            </td>
+            <td width="50%"> Class definition of a an Irregular Polar Grid. An invalid grid will occur if any radii value is negative. If either the angular or radial vectors are empty a valid grid is defined, however, if both the angular and radial vectors are empty an invalid grid is defined. </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2Limits.html">D2Limits</a>
+            </td>
+            <td width="50%"> 2-D Limits Box </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2Line.html">D2Line</a>
+            </td>
+            <td width="50%"> 2 D Line class </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2Matrix.html">D2Matrix</a>
+            </td>
+            <td width="50%"> 2x2 matrix This matrix class can represent a 2x2 matrix of douuble precision quantities. The elements are indexed from (zero,zero). </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2Point.html">D2Point</a>
+            </td>
+            <td width="50%"> D2Point - a 2-D point class </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2PolyLine.html">D2PolyLine</a>
+            </td>
+            <td width="50%"> 2-D polyline sequence of straight line segments connected end to end </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2Profile.html">D2Profile</a>
+            </td>
+            <td width="50%"> 2-D profile This class represents a sequence of spans connected end to end. Each span is either a finite straight line or a circular arc. The number of nodes for a profile is always one more than the number of spans. A closed profile is represented by having the last node equal to the first. The constructors (apart from the copy constructor) generate an 'open-ended' profile consisting of a single node and with no spans. (If the first node is not known when the constructor is invoked, it can be set later by calling setNode() .) The function addSpan() should be called succesively to extend an open-ended profile one span at a time. The function close() may be called to add the final span for what is to be a closed profile. </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2RegularCartesianGrid.html">D2RegularCartesianGrid</a>
+            </td>
+            <td width="50%"> Class definition of a Regular Cartesian Grid. The x and y spacings must be non-zero and positive for this type of grid to be valid. </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2Span.html">D2Span</a>
+            </td>
+            <td width="50%"> Span class - consists of a line or arc, and is used by D2Profile </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2Transform.html">D2Transform</a>
+            </td>
+            <td width="50%"> D2Transform - solid body transformations </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2Vector.html">D2Vector</a>
+            </td>
+            <td width="50%"> 2-D vector class </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D3Arc.html">D3Arc</a>
+            </td>
+            <td width="50%"> A directed 3-D arc </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.html">D3FiniteLine</a>
+            </td>
+            <td width="50%"> Finite line in 3D space </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D3Limits.html">D3Limits</a>
+            </td>
+            <td width="50%"> 3-D limits This object can be in one of 2 states: - unset: origin at ( DBL_MAX, DBL_MAX, DBL_MAX) extent at (-DBL_MAX, -DBL_MAX, -DBL_MAX) - set: xMin &lt;= xMax, yMin &lt;= yMax, zMin &lt;= zMax </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D3Line.html">D3Line</a>
+            </td>
+            <td width="50%"> Finite, Semi-infinite or infinite line in 3D space </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D3Matrix.html">D3Matrix</a>
+            </td>
+            <td width="50%"> 3x3 matrix This matrix class can represent a 3x3 matrix of double recision quantities. The elements are indexed from (zero,zero,zero). </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D3OrientedPlane.html">D3OrientedPlane</a>
+            </td>
+            <td width="50%"> Class definition for an oriented plane This class is intended for use as a local coordinate system so that plane coordinate geometry can be performed. Conceptually it has a one-to-one correspondence with PDMS's orientated plane. Apart from its direct use for the 2-d geometry constructor, it is intended that arcs, planar curves and lines in 3-d are reduced to 2-d via mth2&lt;obj&gt;(const mth3&lt;obj&gt;, const D3OrientedPlane); To create the plane you need to supply an origin (D3Point) and two axes u,v - both D3Vector. The plane normal is then defined by u x v. This class always creates a plane with right-handed orthonormal axes. An internal flag is set if the data is invalid (e.g. the input vectors are null or colinear) and an attempt to use an invalid class will result in an assertion failure. Applications should use the 'inValid()' method to preemptively trap this condition. A cast to a D3Plane exists so that geometric operations on a D3Plane will also work on an D3OrientedPlane; you can also cast to a D3Transform. </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D3Plane.html">D3Plane</a>
+            </td>
+            <td width="50%"> A 3-D Plane Class (with double values) With normal n and dist d, point x is: on the plane if: n.x + d = 0 above the plane if: n.x + d &gt; 0 Alternative format is (a,b,c;d) - point (x,y,z) is above the plane if: ax + by + cz + d &gt; 0 normal always has magnitude 1. </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D3Point.html">D3Point</a>
+            </td>
+            <td width="50%"> 3D Point class </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D3Transform.html">D3Transform</a>
+            </td>
+            <td width="50%"> D3Transform - solid body transformations </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D3Vector.html">D3Vector</a>
+            </td>
+            <td width="50%"> 3D Vector class </td>
+          </tr>
+        </table>
+      </div>
+      <h3 class="dtH3">Interfaces</h3>
+      <div class="tablediv">
+        <table class="dtTABLE" cellspacing="0">
+          <tr valign="top">
+            <th width="50%">Interface</th>
+            <th width="50%">Description</th>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2PointFactory.html">D2PointFactory</a>
+            </td>
+            <td width="50%"> D2PointFactory </td>
+          </tr>
+        </table>
+      </div>
+      <h3 class="dtH3">Enumerations</h3>
+      <div class="tablediv">
+        <table class="dtTABLE" cellspacing="0">
+          <tr valign="top">
+            <th width="50%">Enumeration</th>
+            <th width="50%">Description</th>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2Angle.angleUnits.html">D2Angle.angleUnits</a>
+            </td>
+            <td width="50%"> enum to define units as radians or degrees </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D2Line.LTYPE.html">D2Line.LTYPE</a>
+            </td>
+            <td width="50%"> four possible line types </td>
+          </tr>
+          <tr valign="top">
+            <td width="50%">
+              <a href="Aveva.Pdms.Maths.Geometry.D3Line.LTYPE.html">D3Line.LTYPE</a>
+            </td>
+            <td width="50%"> four possible line types </td>
+          </tr>
+        </table>
+      </div>
+      <hr />
+      <div id="footer">&copy;AVEVA Solutions Ltd 2007</div>
+    </div>
+  </body>
+</html>

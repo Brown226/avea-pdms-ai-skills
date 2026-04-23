@@ -1,0 +1,91 @@
+<html dir="LTR">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=Windows-1252" />
+    <meta name="vs_targetSchema" content="http://schemas.microsoft.com/intellisense/ie5" />
+    <title>D3FiniteLine Members</title>
+    <xml>
+    </xml>
+    <link rel="stylesheet" type="text/css" href="MSDN.css" />
+  </head>
+  <body id="bodyID" class="dtBODY">
+    <div id="nsbanner">
+      <div id="bannerrow1">
+        <table class="bannerparthead" cellspacing="0">
+          <tr id="hdr">
+            <td class="runninghead">AVEVA Maths / Geometry .NET Public Interface</td>
+            <td class="product">
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div id="TitleRow">
+        <h1 class="dtH1">D3FiniteLine Members
+					</h1>
+      </div>
+    </div>
+    <div id="nstext">
+      <p>
+        <a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.html">D3FiniteLine overview</a>
+      </p>
+      <h4 class="dtH4">Public Static Methods</h4>
+      <div class="tablediv">
+        <table class="dtTABLE" cellspacing="0">
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><img src="static.gif" /><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.Create_overloads.html">Create</a></td><td width="50%">Overloaded.  default constructor ( zero length line at origin) </td></tr></table>
+      </div>
+      <h4 class="dtH4">Public Static Operators</h4>
+      <div class="tablediv">
+        <table class="dtTABLE" cellspacing="0">
+<tr VALIGN="top"><td width="50%"><img src="puboperator.gif"></img><img src="static.gif" /><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.op_Equality.html">Equality Operator</a></td><td width="50%"> invoked by left == right True if start and end points match exaclty </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="puboperator.gif"></img><img src="static.gif" /><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.op_Inequality.html">Inequality Operator</a></td><td width="50%"> invoked by left != right True if either start or end point does not match exactly </td></tr></table>
+      </div>
+      <h4 class="dtH4">Public Instance Methods</h4>
+      <div class="tablediv">
+        <table class="dtTABLE" cellspacing="0">
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.Antiparallel_overloads.html">Antiparallel</a></td><td width="50%">Overloaded.  Returns True if lines point in OPPOSITE DIRECTIONS within default tolerance </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.AzimuthalAngleInRadians.html">AzimuthalAngleInRadians</a></td><td width="50%"> azimuthal angle of direction vector of line measured wrt z-direction </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.Box.html">Box</a></td><td width="50%"> Return box that encloses line </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.CheckLength_overloads.html">CheckLength</a></td><td width="50%">Overloaded.  Returns true if length is greater than default tolerance </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.Clone.html">Clone</a></td><td width="50%"> deep copy </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.Coplanar_overloads.html">Coplanar</a></td><td width="50%">Overloaded.  Returns TRUE if lines lie in the same plane Returns TRUE If lines are PARALLEL or ANTIPARALLEL. N.B. uses parallel(FiniteLine,tol) and antparallel(FiniteLine,tol) functions with given tolerance. For non-parallel lines- this routine works by finding these two vectors- A: the vector connecting the two start points B: the vector product of the two line directions If the angle between these two lines is PI radians (within default tolerance), then TRUE will be returned. If either input line is less than fl_TOLERANCE in length FALSE will be returned </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.Direction.html">Direction</a></td><td width="50%"> return direction vector (end - start) </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.DistanceFrom.html">DistanceFrom</a></td><td width="50%"> Shortest distance from line to point. Line treated as FINITE Returns distance from point </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.DistanceFromOrigin.html">DistanceFromOrigin</a></td><td width="50%"> Shortest distance from line to origin. Line treated as FINITE </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.End_overloads.html">End</a></td><td width="50%">Overloaded.  set coordinate values of end point </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.Equals_overloads.html">Equals</a></td><td width="50%">Overloaded.  Test for equality </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.GetHashCode.html">GetHashCode</a></td><td width="50%">
+            
+            </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="ms-help://MS.NETFrameworkSDKv1.1/cpref/html/frlrfSystemObjectClassGetTypeTopic.htm">GetType</a> (inherited from <b>Object</b>)</td><td width="50%">
+        Gets the <a href="ms-help://MS.NETFrameworkSDKv1.1/cpref/html/frlrfSystemTypeClassTopic.htm">Type</a> of the current instance.
+      </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.InterPoint.html">InterPoint</a></td><td width="50%"> Returns an intermediate point along the line (Note: it'll be off the end if |t| &gt; 1) </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.Length.html">Length</a></td><td width="50%"> Return the length of the line </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.Middle.html">Middle</a></td><td width="50%"> Return the mid point of the line </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.MirrorX_overloads.html">MirrorX</a></td><td width="50%">Overloaded.  Mirror X about pivot </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.MirrorY_overloads.html">MirrorY</a></td><td width="50%">Overloaded.  Mirror Y about pivot </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.MirrorZ_overloads.html">MirrorZ</a></td><td width="50%">Overloaded.  Mirror Z about pivot </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.MoveBy.html">MoveBy</a></td><td width="50%"> Move line by given vector </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.NearestPoint.html">NearestPoint</a></td><td width="50%"> Returns point ON FINITE line nearest given point pt </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.NearestPointToOrigin.html">NearestPointToOrigin</a></td><td width="50%"> Returns point on line closest to origin </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.OnLine_overloads.html">OnLine</a></td><td width="50%">Overloaded.  True if point lies on the line (within default tolerance ) </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.Parallel_overloads.html">Parallel</a></td><td width="50%">Overloaded.  true if lines point in the SAME DIRECTION (within default tolerance) Tolerance is max angle between the directions measured in RADIANS N.B. will return FALSE for antiparallel lines. </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.PerpendicularDistance.html">PerpendicularDistance</a></td><td width="50%"> Distance of the given point from the perpendicularPoint() calculated using NearestPoint function. </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.PerpendicularPoint.html">PerpendicularPoint</a></td><td width="50%"> Returns the point on the INFINITELY EXTENDED line from which a perpendicular line can be dropped onto the argument point </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.PolarAngleInRadians.html">PolarAngleInRadians</a></td><td width="50%"> polar angle of direction vector of line </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.Reverse.html">Reverse</a></td><td width="50%"> swap start and end points </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.ScaleBy_overloads.html">ScaleBy</a></td><td width="50%">Overloaded.  Scale by given value about pivot </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.SetValue_overloads.html">SetValue</a></td><td width="50%">Overloaded.  set start and end points </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.Start_overloads.html">Start</a></td><td width="50%">Overloaded.  set coordinate values of start </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.ToString.html">ToString</a></td><td width="50%"> Return string containing description of D3FiniteLine </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.TValue.html">TValue</a></td><td width="50%"> Distance of point p from start point of line in the direction of the line. The distance is returned in units such that one line length = 1 unit. So tValue &gt; 1 -&gt; point lies beyond end of line tValue &lt; 0 -&gt; point lies before start of line 0 &lt;= tValue &lt;= 1 -&gt; can drop a perpendicular from line to point ie. point lies between ends of line </td></tr>
+<tr VALIGN="top"><td width="50%"><img src="pubmethod.gif"></img><a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.UnitDirection.html">UnitDirection</a></td><td width="50%"> Return unit direction vector </td></tr></table>
+      </div>
+      <h4 class="dtH4">See Also</h4>
+      <p>
+        <a href="Aveva.Pdms.Maths.Geometry.D3FiniteLine.html">D3FiniteLine Class</a> | <a href="Aveva.Pdms.Maths.Geometry.html">Aveva.Pdms.Maths.Geometry Namespace</a></p>
+      
+      <hr />
+      <div id="footer">&copy;AVEVA Solutions Ltd 2007</div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<html dir="LTR">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=Windows-1252" />
+    <meta name="vs_targetSchema" content="http://schemas.microsoft.com/intellisense/ie5" />
+    <title>UndoSubscriber Class</title>
+    <xml>
+    </xml>
+    <link rel="stylesheet" type="text/css" href="MSDN.css" />
+  </head>
+  <body id="bodyID" class="dtBODY">
+    <div id="nsbanner">
+      <div id="bannerrow1">
+        <table class="bannerparthead" cellspacing="0">
+          <tr id="hdr">
+            <td class="runninghead">AVEVA Utilities .NET Public Interface</td>
+            <td class="product">
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div id="TitleRow">
+        <h1 class="dtH1">UndoSubscriber Class</h1>
+      </div>
+    </div>
+    <div id="nstext"> The UndoSubscriber class is the base class for components that participate in the undo system. To particpate in the undo system, a new class must be derived from UndoSubscriber. An instance of the class must then be registered in the system via the UndoCaretaker class. For each instance registered, the methods will be invoked as follows: <p> For a start transaction- GetStartState() will be invoked. </p>
+            <p> For a end transaction- GetEndState() will be invoked. </p>
+            <p> For a undo- RestoreStartState() will be invoked.</p>
+            <p> For a redo- RestoreEndState() will be invoked.</p> The states returned by GetStartState, GetEndState will be managed by the undo system <p>For a list of all members of this type, see <a href="Aveva.Pdms.Utilities.Undo.UndoSubscriberMembers.html">UndoSubscriber Members</a>.</p><p><a href="ms-help://MS.NETFrameworkSDKv1.1/cpref/html/frlrfSystemObjectClassTopic.htm">System.Object</a><br />   <b>Aveva.Pdms.Utilities.Undo.UndoSubscriber</b></p><div class="syntax"><div>public abstract class UndoSubscriber</div></div><H4 class="dtH4">Thread Safety</H4><P>Public static (<b>Shared</b> in Visual Basic) members of this type are 
+				safe for multithreaded operations. Instance members are <b>not</b> guaranteed to be 
+				thread-safe.</P><h4 class="dtH4">Requirements</h4><p><b>Namespace: </b><a href="Aveva.Pdms.Utilities.Undo.html">Aveva.Pdms.Utilities.Undo</a></p><p><b>Assembly: </b>Aveva.Pdms.Utilities (in Aveva.Pdms.Utilities.dll)
+					</p><h4 class="dtH4">See Also</h4><p><a href="Aveva.Pdms.Utilities.Undo.UndoSubscriberMembers.html">UndoSubscriber Members</a> | <a href="Aveva.Pdms.Utilities.Undo.html">Aveva.Pdms.Utilities.Undo Namespace</a></p><hr /><div id="footer">&copy;AVEVA Solutions Ltd 2007</div></div>
+  </body>
+</html>

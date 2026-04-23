@@ -1,0 +1,66 @@
+<html dir="LTR">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=Windows-1252" />
+    <meta name="vs_targetSchema" content="http://schemas.microsoft.com/intellisense/ie5" />
+    <title>UpdateOptions Enumeration</title>
+    <xml>
+    </xml>
+    <link rel="stylesheet" type="text/css" href="MSDN.css" />
+  </head>
+  <body id="bodyID" class="dtBODY">
+    <div id="nsbanner">
+      <div id="bannerrow1">
+        <table class="bannerparthead" cellspacing="0">
+          <tr id="hdr">
+            <td class="runninghead">Common Application Framework</td>
+            <td class="product">
+            </td>
+          </tr>
+        </table>
+      </div>
+      <div id="TitleRow">
+        <h1 class="dtH1">UpdateOptions Enumeration</h1>
+      </div>
+    </div>
+    <div id="nstext">
+      <p> Enumerations for the options for automatically updating the state of a MenuTool following state changes to an child StateButtonTool or ButtonTool. This enumeration can be treated as a bit field; that is, a set of flags. Bit fields can be combined using a bitwise OR operation. </p>
+      <p>This enumeration has a <a href="ms-help://MS.NETFrameworkSDKv1.1/cpref/html/frlrfSystemFlagsAttributeClassTopic.htm">
+						FlagsAttribute</a>
+						attribute that allows a bitwise combination of its member values.</p>
+      <div class="syntax">
+        <div>public enum UpdateOptions</div>
+      </div>
+      <h4 class="dtH4">Members</h4>
+      <div class="tablediv">
+        <table class="dtTABLE" cellspacing="0">
+          <tr valign="top">
+            <th width="40%">Member Name</th>
+            <th width="40%">Description</th>
+            <th width="20%">Value</th>
+          </tr>
+<tr valign="top"><td><b>None</b></td><td> No automatic updating. </td><td>0</td></tr>
+<tr valign="top"><td><b>Image</b></td><td> Update image of MenuTool. </td><td>1</td></tr>
+<tr valign="top"><td><b>ToolTip</b></td><td> Update tooltip of MenuTool. </td><td>2</td></tr>
+<tr valign="top"><td><b>Command</b></td><td> Update associated command of MenuTool. </td><td>4</td></tr>
+<tr valign="top"><td><b>CheckedState</b></td><td> Update Checked state of MenuTool. </td><td>8</td></tr>
+<tr valign="top"><td><b>All</b></td><td> Update Image, Tooltip, Command and CheckedState. </td><td>15</td></tr>
+<tr valign="top"><td><b>ResetOnUncheck</b></td><td> Restore MenuTool state after unchecking a child StateButtonTool. </td><td>16</td></tr></table>
+      </div>
+      <h4 class="dtH4">Requirements</h4>
+      <p>
+        <b>Namespace: </b>
+        <a href="Aveva.ApplicationFramework.Presentation.html">Aveva.ApplicationFramework.Presentation</a>
+      </p>
+      <p>
+        <b>Assembly: </b>Aveva.ApplicationFramework.Presentation (in Aveva.ApplicationFramework.Presentation.dll)
+					</p>
+      <h4 class="dtH4">See Also</h4>
+      <p>
+        <a href="Aveva.ApplicationFramework.Presentation.html">Aveva.ApplicationFramework.Presentation Namespace</a>
+      </p>
+      
+      <hr />
+      <div id="footer">©AVEVA Solutions Ltd 2007</div>
+    </div>
+  </body>
+</html>
